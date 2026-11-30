@@ -1,0 +1,96 @@
+/* Estilos generales */
+body{
+    font-family: Arial, sans-serif;
+    margin: 0;
+    padding: 0;
+    background-color:#f4f4f9; /*fondo de color claro */
+    color: #333; /* color de texto oscuro */   
+}
+
+/* estilos para el emcabezado */
+header{
+    background-color: #4a90e2; /* azul claro */
+    color:white; /*color de texto blanco */
+    padding: 20px;
+    text-align: center;
+}
+
+/*estilos para la nav */
+nav {
+    background-color: #333; /* color de fondo oscuro */
+    color: white; /* color de texto blanco */
+    padding: 10px;
+}
+
+nav ul {
+    list-style-type: none;
+    margin: 0;
+    padding: 0;
+    display: flex;
+    justify-content: center;
+}
+
+nav ul li {
+    margin: 0 15px;
+    cursor: pointer;
+}
+
+/* estilos para main */
+main {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-around;
+    padding: 20px;
+}
+
+/* estilos para article */
+article {
+    background-color: white;
+    border-radius: 8px; /* esquinas redondeadas */
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1); /* sombra suave */
+    margin: 20px;
+    padding: 20px;
+    flex: 1 1 300px;
+    max-width: 500px;
+}
+
+article h2 {
+    color:#4a90e2; /* azul claro para titulos*/ 
+}
+
+/* estilos para aside */
+aside {
+    background-color: #f4f4f9; /* fondo claro */
+    border: 1px solid #ddd;
+    padding: 20px;
+    margin: 20px;
+    flex: 1 1 300px;
+    max-width: 300px;
+}
+
+aside h2 {
+    color:#333; /* color oscuro para titulos */
+}
+
+/* estilos del footer */
+footer {
+    background-color: #333; /* color de fondo oscuro */
+    color: white; /* color de texto blanco */
+    text-align: center;
+    padding: 10px;
+    position: relative;
+    bottom: 0;
+    width: 100%;
+}
+
+/* estios responsive */
+@media (max-width: 768px) {
+    main {
+        flex-direction: column;
+        align-items: center;
+    }
+
+    article, aside {
+        max-width: 90%;
+    }
+}    
